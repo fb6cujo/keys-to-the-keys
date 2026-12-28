@@ -1,6 +1,6 @@
 name: Idea
 description: Something you would like to see in the mod
-labels: ["enhancement"]
+labels: ["enhancement", "new"]
 body:
   - type: textarea
     id: idea

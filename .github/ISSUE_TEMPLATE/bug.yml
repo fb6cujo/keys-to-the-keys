@@ -1,6 +1,6 @@
 name: Bug
 description: Something looks wrong, does not work or crashed
-labels: ["bug"]
+labels: ["bug", "new"]
 body:
   - type: markdown
     attributes:
