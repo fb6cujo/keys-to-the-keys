@@ -44,7 +44,7 @@ The mod does nothing until you have finished the story.
 - Only part of Lucia's bedwear may show
 - Jason does not walk into the bathroom by himself. He is moved in and out of it while you are not looking. If you keep watching him, he goes to bed in his clothes
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
-- Burned rubble can lie on the floor after you load a save made at Keys. This happens often. Loading again may clear it; only the look is affected
+- Burned rubble can lie on the floor after you load a save made at Keys. Some days it is there after many loads, other days never. Loading again may clear it; as far as we know only the look is affected
 - A car spot can show up at Jason's mailbox
 - The picture can be blurry for a few seconds after loading a save made at Keys
 - Lucia looks grey in the character switcher
