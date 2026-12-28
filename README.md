@@ -59,14 +59,15 @@ The mod does nothing until you have finished the story.
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA and ViceHook. Works with VODKA 0.7.7 to 0.9.2 (0.9.2 itself is not tested yet) and ViceHook 0.31.0.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Most testing was on VODKA 0.9.1. VODKA 0.9.2 is not tested yet.
+- You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
 - **The mod changes your save for good.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
 - Pick up Jason's $5,000 Rainy Day Fund in the burned house first, if you have not yet. It is not tested whether you can still reach it with the mod on.
 
 ## Install
 1. Close the game. **Back up your saves now if you have not yet.**
-2. Download `KeysToTheKeys.asi` from [Releases](https://github.com/fb6cujo/keys-to-the-keys/releases) and put it in VODKA's `mods` folder.
+2. Download `KeysToTheKeys.asi` from [Releases](https://github.com/fb6cujo/keys-to-the-keys/releases) and put it in VODKA's `mods` folder. That is the right folder with VISE too.
 3. Start the game and load your save.
 
 **You were a playtester?** Delete `Keys2Keys-Playtest.asi` first. Never keep both.
@@ -78,7 +79,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 28 December 2026, 4 of 54 scanners on VirusTotal flagged version 0.9.1, Microsoft among them: [see the full result](https://www.virustotal.com/gui/file/106a25204f83492ca929aff0d90d4fbd541d3768c480c08a54fab6364fce5ffe).
+Some antivirus programs flag this mod. On 28 December 2026, 2 of 69 scanners on VirusTotal flagged version 0.9.2, Microsoft among them: [see the full result](https://www.virustotal.com/gui/file/73eaba624acbaef74b4ab546e5ac4e56cb1e79f86fc8f517c58164540de9f4ad).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
@@ -118,6 +119,6 @@ Either way, please add `KeysToTheKeys.log` from the `mods` folder, and the time 
 Windows user names are taken out of both files, but have a look before you post them: **everything here is public.**
 
 ## Licence
-Free to use. Please do not re-upload the file or use parts of it elsewhere. See `LICENSE.txt`.
+Free to use. Please do not re-upload the file or use parts of it elsewhere. See [`LICENSE.txt`](LICENSE.txt). Notices for ViceHook and VISE are in [`THIRD-PARTY.md`](THIRD-PARTY.md).
 
 Unofficial fan project, not connected to Rockstar Games or Take-Two Interactive.

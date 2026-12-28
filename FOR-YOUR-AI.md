@@ -5,7 +5,7 @@
 This file is background for an assistant that helps a player install this mod or report a bug. The player decides what happens on their PC.
 
 ## What it is
-Keys to the Keys is an unofficial single-player mod for Grand Theft Auto VI on PC. It is one plugin file, `KeysToTheKeys.asi`, loaded by ViceHook inside VODKA. It is a public beta: bugs are expected. The source is closed.
+Keys to the Keys is an unofficial single-player mod for Grand Theft Auto VI on PC. It is one plugin file, `KeysToTheKeys.asi`, loaded by ViceHook or VISE inside VODKA. It is a public beta: bugs are expected. The source is closed.
 
 After the story, Jason's house in Key Lento is a burned ruin. The mod restores it as a home for Jason and Lucia. It uses the game's own house, furniture, animations and home scripts, and changes the running game in memory, not the game files.
 
@@ -29,7 +29,10 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Close the game before adding or removing the plugin.
 - Do not edit, delete or "repair" save files. Do not patch or decompile the plugin.
 - Do not install it together with `Keys2Keys-Playtest.asi`, the earlier test version of the same mod.
-- Works with VODKA 0.7.7 to 0.9.2 (most testing was on 0.9.1; 0.9.2 itself is not tested yet) and ViceHook 0.31.0. Do not advise downloading other versions from unknown sites.
+- Works with VODKA 0.7.7 or newer. Most testing was on VODKA 0.9.1; VODKA 0.9.2 is not tested yet.
+- Needs one loader: ViceHook 0.31.0 or VISE 1.2.0 (VISE only from mod version 0.9.2 on). Never both in the same folder: the game then crashes at the start.
+- With VISE and mod version 0.9.0 or 0.9.1, Keys is never given to the player and most prompts are missing. The answer is to update the mod.
+- Do not advise downloading other versions from unknown sites.
 - Money must come out of the stash before the mod is removed, and the game has to be saved after that. A character carries $20,000 at most; more than that comes out in parts, with a trip to the bank in between.
 - Undoing the ownership of Keys: only the save copy made before installing is known to work. The save editor Save Garage may allow it one day; version 1.64.0 refuses to remove story safehouses such as this one. Check what the player's version says, and only ever try it on a copy of the save.
 - If you are not sure, say so. A guess written as a fact makes a bug harder to find.
@@ -88,7 +91,7 @@ Played as (Jason / Lucia):
 Where, and time on the game's clock:
 Time on my PC's clock:
 Happens again if I repeat it (yes / no / not tried):
-VODKA version, ViceHook version, other mods:
+VODKA version, loader (ViceHook or VISE) and its version, other mods:
 Files attached:
 ```
 Help the player fill it in with what they saw, and quote the log lines around that time. Keep what was seen apart from what you think caused it. Check the files for personal details before they are sent.
