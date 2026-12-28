@@ -77,6 +77,19 @@ To check the download, compare this with the SHA-256 on the release page:
 Get-FileHash KeysToTheKeys.asi
 ```
 
+## Antivirus warnings
+Some antivirus programs flag this mod. On 28 December 2026, 4 of 54 scanners on VirusTotal flagged version 0.9.1, Microsoft among them: [see the full result](https://www.virustotal.com/gui/file/106a25204f83492ca929aff0d90d4fbd541d3768c480c08a54fab6364fce5ffe).
+
+We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
+- It is new and has no digital signature
+- It changes the running game's memory. That is how the mod works
+- It checks a few keys while you play, for walking and for the character switcher. It does not record what you type
+- It goes online once per start, to ask GitHub if there is a newer version. It downloads and installs nothing, and [you can turn this off](#updates)
+
+**Not sure? Then wait.** Please do not turn off your antivirus for this mod.
+
+Only download it from this page, and [compare the SHA-256](#install) to be sure you have the same file. We will never ask you to run a command from a comment.
+
 ## Updates
 When the game starts, the mod asks GitHub once if there is a newer version, and tells you in the game if there is (bottom left, after your first few steps). It downloads and installs nothing by itself, and sends nothing about you or your save. As with any website, GitHub sees your internet address.
 
