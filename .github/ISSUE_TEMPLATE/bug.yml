@@ -1,0 +1,48 @@
+name: Bug
+description: Something looks wrong, does not work or crashed
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "One problem per report, please. Everything here is public: check your files for personal details first."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who were you playing?
+      options: [Jason, Lucia, Not sure]
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Time on your PC's clock when it happened
+      description: The log uses this time. The in-game time helps too.
+      placeholder: "23:06, about 9 PM in the game"
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again?
+      options: [Every time, Sometimes, Only once so far, Not tried]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "Mod 0.9.0, VODKA 0.9.1, ViceHook 0.31.0, other mods: none"
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Log and pictures
+      description: Drag KeysToTheKeys.log from the mods folder in here. After a crash, start the game once more and add KeysToTheKeys-report.txt as well.
