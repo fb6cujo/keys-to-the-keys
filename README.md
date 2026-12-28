@@ -46,7 +46,7 @@ The mod does nothing until you have finished the story.
 - Jason sometimes drinks at the kitchen counter with nothing in his hand
 - The prompt to go out together can be missing while Jason stands at the kitchen counter
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
-- Burned rubble can show for a few seconds, mostly in the morning
+- Burned rubble can show up on the floor, mostly in the morning. It can stay until you load a save again
 - A car spot can show up at Jason's mailbox
 - The picture can be blurry for a few seconds after loading a save made at Keys
 - Lucia looks grey in the character switcher
