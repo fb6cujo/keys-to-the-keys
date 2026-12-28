@@ -1,6 +1,7 @@
 name: Bug
 description: Something looks wrong, does not work or crashed
 labels: ["bug", "new"]
+assignees: ["fb6cujo"]
 body:
   - type: markdown
     attributes:
