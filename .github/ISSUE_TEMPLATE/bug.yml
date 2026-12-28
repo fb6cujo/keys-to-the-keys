@@ -38,7 +38,7 @@ body:
     id: versions
     attributes:
       label: Versions
-      placeholder: "Mod 0.9.0, VODKA 0.9.1, ViceHook 0.31.0, other mods: none"
+      placeholder: "Mod 0.9.1, VODKA 0.9.1, ViceHook 0.31.0, other mods: none"
     validations:
       required: true
   - type: textarea

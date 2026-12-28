@@ -43,8 +43,6 @@ The mod does nothing until you have finished the story.
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
 - Jason does not walk into the bathroom by himself. He is moved in and out of it while you are not looking. If you keep watching him, he goes to bed in his clothes
-- Jason sometimes drinks at the kitchen counter with nothing in his hand
-- The prompt to go out together can be missing while Jason stands at the kitchen counter
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
 - Burned rubble can show up on the floor, mostly in the morning. Sometimes it stays; loading a save again should clear it
 - A car spot can show up at Jason's mailbox
