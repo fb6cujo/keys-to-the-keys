@@ -45,7 +45,6 @@ The mod does nothing until you have finished the story.
 - Only part of Lucia's bedwear may show
 - Jason does not walk into the bathroom by himself. He is moved in and out of it while you are not looking. If you keep watching him, he goes to bed in his clothes
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
-- Burned rubble can lie on the floor after you load a save made at Keys. Some days it is there after many loads, other days never. Loading again may clear it; as far as we know only the look is affected
 - A car spot can show up at Jason's mailbox
 - The picture can be blurry for a few seconds after loading a save made at Keys
 - Lucia looks grey in the character switcher
@@ -56,12 +55,11 @@ The mod does nothing until you have finished the story.
 - Lucia using her own side of the bed
 - A second save spot
 - Workouts at the house
-- A full test with VODKA 0.9.2
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Most testing was on VODKA 0.9.1. VODKA 0.9.2 is not tested yet.
-- **LarpMoreBetter: not tested by us.** A player tested version 0.9.3 of this mod with LarpMoreBetter 0.9.1 independently: the house works, but "Head out" at Keys crashes the game ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). We are working on it. Until then, please do not use "Head out" at Keys there.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.4 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- **LarpMoreBetter: not tested by us.** A player tested version 0.9.3 of this mod with LarpMoreBetter 0.9.1 independently: the house worked, but "Head out" at Keys crashed the game. Version 0.9.4 has a fix for that, but nobody has confirmed it on LarpMoreBetter yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves before you try it.
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
 - **The mod changes your save for good.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
@@ -81,7 +79,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 28 December 2026, 1 of 70 scanners on VirusTotal flagged version 0.9.3: [see the full result](https://www.virustotal.com/gui/file/475d071f763c8d392bb5067a029edd979cbf74f3eee3d1f09e4e1a5c6c3543a6).
+Some antivirus programs flag this mod. On 29 December 2026, 1 of 70 scanners on VirusTotal flagged version 0.9.4: [see the full result](https://www.virustotal.com/gui/file/7ba46d6618c2569c8f1b48afb74cc0cb3a5f8d0ae8d8c02a54d5dbc9731a283a).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
