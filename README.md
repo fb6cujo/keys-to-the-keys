@@ -43,7 +43,7 @@ The mod does nothing until you have finished the story.
 - **The final mission has not been tested with the mod yet.** Keep a save without the mod if you want to play it again
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
-- Jason does not walk into the bathroom by himself. He is moved in and out of it while you are not looking. If you keep watching him, he goes to bed in his clothes
+- Jason does not close the bathroom door behind him
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
 - A car spot can show up at Jason's mailbox
 - The picture can be blurry for a few seconds after loading a save made at Keys
@@ -58,7 +58,7 @@ The mod does nothing until you have finished the story.
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.4 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.5 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - **LarpMoreBetter: not tested by us.** A player tested version 0.9.3 of this mod with LarpMoreBetter 0.9.1 independently: the house worked, but "Head out" at Keys crashed the game. Version 0.9.4 has a fix for that, but nobody has confirmed it on LarpMoreBetter yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves before you try it.
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
@@ -79,7 +79,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 29 December 2026, 1 of 70 scanners on VirusTotal flagged version 0.9.4: [see the full result](https://www.virustotal.com/gui/file/7ba46d6618c2569c8f1b48afb74cc0cb3a5f8d0ae8d8c02a54d5dbc9731a283a).
+Some antivirus programs flag this mod. On 29 December 2026, 1 of 69 scanners on VirusTotal flagged version 0.9.5, Microsoft's: [see the full result](https://www.virustotal.com/gui/file/b5ac1cc2e21f9727ccdac1399b4ca20914c6f693b5ac217607c157970291b93a).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature

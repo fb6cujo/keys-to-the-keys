@@ -29,7 +29,7 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Close the game before adding or removing the plugin.
 - Do not edit, delete or "repair" save files. Do not patch or decompile the plugin.
 - Do not install it together with `Keys2Keys-Playtest.asi`, the earlier test version of the same mod.
-- Works with VODKA 0.7.7 or newer. Mod version 0.9.4 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- Works with VODKA 0.7.7 or newer. Mod version 0.9.5 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - LarpMoreBetter is not tested by us. A player tested 0.9.3 on LarpMoreBetter 0.9.1 independently: the house worked, "Head out" at Keys crashed the game (issue 14). 0.9.4 has a fix that nobody has confirmed there yet; do not tell the user that LarpMoreBetter is supported.
 - Needs one loader: ViceHook 0.31.0 or VISE 1.2.0 (VISE only from mod version 0.9.2 on). Never both in the same folder: the game then crashes at the start.
 - With VISE and mod version 0.9.0 or 0.9.1, Keys is never given to the player and most prompts are missing. The answer is to update the mod.
