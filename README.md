@@ -21,6 +21,7 @@ Jason's house in Key Lento, back as a home after the story: repaired, furnished 
 **Outside**
 - Jason's car stands on the driveway and Lucia's under the house. After every load, both are back home
 - One save spot for another car, under the house
+- The punching bag hangs under the house, next to the car spot. Walk up to it unarmed and punch; there is no prompt
 - Jason's boats and bikes are back at the house
 
 **House rules, as at the game's other homes**
@@ -79,7 +80,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 28 December 2026, 2 of 69 scanners on VirusTotal flagged version 0.9.2, Microsoft among them: [see the full result](https://www.virustotal.com/gui/file/73eaba624acbaef74b4ab546e5ac4e56cb1e79f86fc8f517c58164540de9f4ad).
+Some antivirus programs flag this mod. On 28 December 2026, 1 of 70 scanners on VirusTotal flagged version 0.9.3: [see the full result](https://www.virustotal.com/gui/file/475d071f763c8d392bb5067a029edd979cbf74f3eee3d1f09e4e1a5c6c3543a6).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
