@@ -43,10 +43,11 @@ The mod does nothing until you have finished the story.
 - **The final mission has not been tested with the mod yet.** Keep a save without the mod if you want to play it again
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
-- Jason does not close the bathroom door behind him
+- Lucia can wake up in her Chapter 1 outfit with the ankle monitor. After a short while she has her own clothes on again
 - The bed covers can disappear for about two seconds after Lucia gets out of bed
 - A car spot can show up at Jason's mailbox
-- The picture can be blurry for a few seconds after loading a save made at Keys
+- Lucia can be missing her sleep prompt at the bed (seen once). Switching to Jason and back brings it back
+- Right after starting the game, the picture can look a little rough for about a second
 - Lucia looks grey in the character switcher
 
 ## Planned
@@ -55,11 +56,12 @@ The mod does nothing until you have finished the story.
 - Lucia using her own side of the bed
 - A second save spot
 - Workouts at the house
+- Voice lines that fit the house better. Right now you hear a mix of Chapter 1 and Chapter 5 lines at Keys, some of them about the penthouse
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.5 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
-- **LarpMoreBetter: not tested by us.** A player tested version 0.9.3 of this mod with LarpMoreBetter 0.9.1 independently: the house worked, but "Head out" at Keys crashed the game. Version 0.9.4 has a fix for that, but nobody has confirmed it on LarpMoreBetter yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves before you try it.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.6 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- **LarpMoreBetter: independently tested by a player, not by us.** Version 0.9.5 of this mod ran on LarpMoreBetter 0.9.1 with ViceHook 0.34.0: "Head out", sleeping, loading a save made at Keys and switching at home worked. Two things did not: Lucia's daily plans, and switching to her from far away. Version 0.9.6 has a fix for the plans, but nobody has confirmed it there yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves first
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
 - **The mod changes your save for good.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
@@ -79,7 +81,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 29 December 2026, 1 of 69 scanners on VirusTotal flagged version 0.9.5, Microsoft's: [see the full result](https://www.virustotal.com/gui/file/b5ac1cc2e21f9727ccdac1399b4ca20914c6f693b5ac217607c157970291b93a).
+Some antivirus programs flag this mod. On 29 December 2026, 1 of 70 scanners on VirusTotal flagged version 0.9.6, Microsoft's: [see the full result](https://www.virustotal.com/gui/file/8e1e0503e372770284442008a64f808f3509e0bd559aa2155f43c17710aad692).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
