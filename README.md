@@ -61,6 +61,7 @@ The mod does nothing until you have finished the story.
 ## Before you install
 - **Finish the story first.**
 - You need the PC version in single player, with VODKA 0.7.7 or newer. Most testing was on VODKA 0.9.1. VODKA 0.9.2 is not tested yet.
+- **LarpMoreBetter: not tested by us.** A player tested version 0.9.3 of this mod with LarpMoreBetter 0.9.1 independently: the house works, but "Head out" at Keys crashes the game ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). We are working on it. Until then, please do not use "Head out" at Keys there.
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
 - **The mod changes your save for good.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
