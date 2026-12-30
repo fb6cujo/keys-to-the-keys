@@ -29,7 +29,7 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Close the game before adding or removing the plugin.
 - Do not edit, delete or "repair" save files. Do not patch or decompile the plugin.
 - Do not install it together with `Keys2Keys-Playtest.asi`, the earlier test version of the same mod.
-- Works with VODKA 0.7.7 or newer. Mod version 0.9.6 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- Works with VODKA 0.7.7 or newer. Mod version 0.9.7 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - LarpMoreBetter is not tested by us. A player tested 0.9.5 on LarpMoreBetter 0.9.1 with ViceHook 0.34.0 independently (issue 14): "Head out", sleeping, loading at Keys and switching at home worked; Lucia's daily plans were not found and a switch to her from far away ended in the penthouse. 0.9.6 has a fix for the plans, not confirmed there yet. Tell the user exactly that, not that LarpMoreBetter is supported.
 - Penthouse or Chapter 5 voice lines at Keys are a known quirk, not a bug: do not suggest a bug report for them.
 - Needs one loader: ViceHook 0.31.0 or VISE 1.2.0 (VISE only from mod version 0.9.2 on). Never both in the same folder: the game then crashes at the start.
