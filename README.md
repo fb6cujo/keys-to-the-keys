@@ -2,7 +2,7 @@
 
 Jason's house in Key Lento, back as a home after the story: repaired, furnished and lived in, for Jason and Lucia.
 
-> **BACK UP YOUR OWN SAVES BEFORE YOU INSTALL THIS MOD.** It changes your save for good, and your backup is the only way back. [How to do it](#before-you-install)
+> **BACK UP YOUR OWN SAVES BEFORE YOU INSTALL THIS MOD.** It changes your save permanently, and your backup is the only way back. [How to do it](#before-you-install)
 >
 > This is a beta, so expect bugs. Please [report what you find](#found-a-bug).
 
@@ -31,7 +31,7 @@ Jason's house in Key Lento, back as a home after the story: repaired, furnished 
 **Also different**
 - The final mission's marker is hidden on the map. The mission itself stays in the Story list
 
-The mod does nothing until you have finished the story.
+The mod changes nothing in the game until you have finished the story.
 
 ## Not in yet
 - A settings menu. Everything is on or off together
@@ -58,17 +58,17 @@ The mod does nothing until you have finished the story.
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.7 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.8 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - **LarpMoreBetter: independently tested by a player, not by us.** Version 0.9.5 of this mod ran on LarpMoreBetter 0.9.1 with ViceHook 0.34.0: "Head out", sleeping, loading a save made at Keys and switching at home worked. Two things did not: Lucia's daily plans, and switching to her from far away. Version 0.9.6 has a fix for the plans, but nobody has confirmed it there yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves first
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
-- **Back up your own saves first.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
-- **The mod changes your save for good.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
-- Pick up Jason's $5,000 Rainy Day Fund in the burned house first, if you have not yet. It is not tested whether you can still reach it with the mod on.
+- Pick up Jason's $5,000 Rainy Day Fund in the burned house and save, if you have not yet. It is not tested whether you can still reach it with the mod on.
+- **Then back up your own saves.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
+- **The mod changes your save permanently.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
 
 ## Install
 1. Close the game. **Back up your saves now if you have not yet.**
 2. Download `KeysToTheKeys.asi` from [Releases](https://github.com/fb6cujo/keys-to-the-keys/releases) and put it in VODKA's `mods` folder. That is the right folder with VISE too.
-3. Start the game and load your save.
+3. Start the game and load your save. The first time you still start where you last saved, for example at the penthouse. Go to Key Lento: the house is repaired. Save there, and you start there from then on.
 
 **You were a playtester?** Delete `Keys2Keys-Playtest.asi` first. Never keep both.
 
@@ -79,7 +79,7 @@ Get-FileHash KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 29 December 2026, 3 of 70 scanners on VirusTotal flagged version 0.9.7, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/c7454a6765bc4a9dae98d2c0b3fd5aa7559398da8685862ea30ba15fe73bb270).
+Some antivirus programs flag this mod. On 30 December 2026, 2 of 67 scanners on VirusTotal flagged version 0.9.8, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/19b9210ba0074c2f8e7e137c4350b69fb93ac1987ea826dbcab3f594dbf10e4e).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
@@ -87,14 +87,16 @@ We checked the file and believe this is a false alarm. The scanners do not say e
 - It checks a few keys while you play, for walking and for the character switcher. It does not record what you type
 - It goes online once per start, to ask GitHub if there is a newer version. It downloads and installs nothing, and [you can turn this off](#updates)
 
-**Not sure? Then wait.** Please do not turn off your antivirus for this mod.
+**Not sure? Then wait.** Please do not turn off your antivirus for this mod. If the file is suddenly gone from the `mods` folder, your antivirus has probably moved it to its quarantine.
 
 Only download it from this page, and [compare the SHA-256](#install) to be sure you have the same file. We will never ask you to run a command from a comment.
 
 ## Updates
 When the game starts, the mod asks GitHub once if there is a newer version, and tells you in the game if there is (bottom left, after your first few steps). It downloads and installs nothing by itself, and sends nothing about you or your save. As with any website, GitHub sees your internet address.
 
-To turn this off, put an empty file named `KeysToTheKeys-noupdate.txt` in the `mods` folder.
+**To update:** close the game, download the new `KeysToTheKeys.asi` from [Releases](https://github.com/fb6cujo/keys-to-the-keys/releases) and replace the old one in the `mods` folder.
+
+To turn this off, put an empty file named `KeysToTheKeys-noupdate.txt` in the `mods` folder. If Windows hides file endings, make sure it is not called `.txt.txt`.
 
 ## Good to know
 - **You start where you saved.** Only saves made at Keys start at Keys. Right next to the house (about 50 m) counts as Keys too.
@@ -102,7 +104,7 @@ To turn this off, put an empty file named `KeysToTheKeys-noupdate.txt` in the `m
 - **You can only carry $20,000.** That is the game's own limit: anything above it is lost, also when you take it out of the stash.
 
 ## Remove
-1. With the mod still on, **empty the stash**. You cannot reach it without the mod. If there is more than $20,000 in it, take it out in parts and bank it in between.
+1. With the mod still on, **empty the stash**. You cannot reach it without the mod. You can only carry $20,000, so bank the cash you have on you first. Then take the money out in parts and bank it in between.
 2. Drive any extra car out of the spot under the house. If you leave it there, it stays in your save, but it does not stand at the house without the mod.
 3. Save in a new slot and close the game.
 4. Delete `KeysToTheKeys.asi`.
