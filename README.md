@@ -44,12 +44,10 @@ The mod changes nothing in the game until you have finished the story.
 - **The final mission has not been tested with the mod yet.** Keep a save without the mod if you want to play it again
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
-- The bed covers can disappear for about two seconds after Lucia gets out of bed
-- Lucia can be missing her sleep prompt at the bed (seen once). Switching to Jason and back brings it back
+- Lucia can be missing her sleep prompt at the bed (seen once by a player, should be fixed in 0.9.10). If it still happens: switching to Jason and back brings it back, and please send the log
 - Right after starting the game, the picture can look a little rough for about a second
 - Lucia looks grey in the character switcher
-- After a night together, Jason may only move between a few spots at home, without "Head out", until you load a save
-- In the evening, Jason can get stuck at the kitchen counter for a few seconds
+- After a night together, it can take part of the morning until Jason has his normal day and "Head out" back
 
 ## Planned
 - A settings menu: mod on and off, house repaired or not, bedroom wall colour, and help with preparing a save before you remove the mod
@@ -61,7 +59,7 @@ The mod changes nothing in the game until you have finished the story.
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.9 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.10 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - **LarpMoreBetter: independently tested by a player, not by us.** Version 0.9.5 of this mod ran on LarpMoreBetter 0.9.1 with ViceHook 0.34.0: "Head out", sleeping, loading a save made at Keys and switching at home worked. Two things did not: Lucia's daily plans, and switching to her from far away. Version 0.9.6 has a fix for the plans, but nobody has confirmed it there yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves first
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - Pick up Jason's $5,000 Rainy Day Fund in the burned house and save, if you have not yet. It is not tested whether you can still reach it with the mod on.
@@ -82,7 +80,7 @@ Get-FileHash .\KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 30 December 2026, 2 of 66 scanners on VirusTotal flagged version 0.9.9, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/78293a4e9fa742220070f74f7a16653a6b02fc1e2dff2698d1e5629f88c26a76).
+Some antivirus programs flag this mod. On 31 December 2026, 2 of 70 scanners on VirusTotal flagged version 0.9.10, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/00b500f74fb0ee50f862a4d9960f000440e22fb24493f480536520ba4acd6c5e).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
