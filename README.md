@@ -41,7 +41,7 @@ The mod changes nothing in the game until you have finished the story.
 - Lucia's own way into the shared bed; for now she climbs over Jason
 
 ## Known bugs
-- **The final mission has not been tested with the mod yet.** Keep a save without the mod if you want to play it again
+- **The final mission stops after Mendez while the mod is installed** ([#11](https://github.com/fb6cujo/keys-to-the-keys/issues/11), reported by a player). Before you play it again, close the game and take `KeysToTheKeys.asi` out of the `mods` folder. Put it back when you are done
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
 - Lucia can be missing her sleep prompt at the bed (seen once by a player, should be fixed in 0.9.10). If it still happens: switching to Jason and back brings it back, and please send the log
