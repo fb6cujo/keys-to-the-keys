@@ -29,13 +29,13 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Close the game before adding or removing the plugin.
 - Do not edit, delete or "repair" save files. Do not patch or decompile the plugin.
 - Do not install it together with `Keys2Keys-Playtest.asi`, the earlier test version of the same mod.
-- Works with VODKA 0.7.7 or newer. Mod version 0.9.8 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- Works with VODKA 0.7.7 or newer. Mod version 0.9.9 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - LarpMoreBetter is not tested by us. A player tested 0.9.5 on LarpMoreBetter 0.9.1 with ViceHook 0.34.0 independently (issue 14): "Head out", sleeping, loading at Keys and switching at home worked; Lucia's daily plans were not found and a switch to her from far away ended in the penthouse. 0.9.6 has a fix for the plans, not confirmed there yet. Tell the user exactly that, not that LarpMoreBetter is supported.
-- Penthouse or Chapter 5 voice lines at Keys are a known quirk, not a bug: do not suggest a bug report for them.
+- From mod version 0.9.9 on, 12 home conversations about the penthouse or Giorgio no longer come up at Keys. Two others (the cameras and nice cars, and the new apartment) can still come up; that is known. All other Chapter 5 lines stay on purpose, because the story is finished: do not suggest a bug report for them.
 - Needs one loader: ViceHook 0.31.0 or VISE 1.2.0 (VISE only from mod version 0.9.2 on). Never both in the same folder: the game then crashes at the start.
 - With VISE and mod version 0.9.0 or 0.9.1, Keys is never given to the player and most prompts are missing. The answer is to update the mod.
 - Do not advise downloading other versions from unknown sites.
-- Money must come out of the stash before the mod is removed, and the game has to be saved after that. A character carries $20,000 at most and loses anything above it. So the cash they carry goes to the bank first, then the stash comes out in parts, with a trip to the bank in between.
+- Money must come out of the stash before the mod is removed, and the game has to be saved after that. A character carries $20,000 at most and loses anything above it. So the cash they carry goes to the bank first, then the stash comes out in parts, with a trip to the bank in between. An extra car on the save spot under the house is driven out first too. The full steps are in the readme under removing the mod.
 - Undoing the ownership of Keys: only the save copy made before installing is known to work. The save editor Save Garage may allow it one day; version 1.64.0 refuses to remove story safehouses such as this one. Check what the player's version says, and only ever try it on a copy of the save.
 - If you are not sure, say so. A guess written as a fact makes a bug harder to find.
 
@@ -67,6 +67,8 @@ Each line starts with the PC's local time. A line starting with `=====` marks a 
 | `[STASH]`, `[CARS]`, `[VEHICLES]` | Money, cars, Jason's other vehicles |
 | `[SHED]` | The door under the house |
 | `[FINALE]` | The hidden mission marker |
+| `[MISSION]` | A mission starts or ends (from 0.9.9 on) |
+| `[CONV]` | The penthouse conversations that are left out (from 0.9.9 on) |
 | `[UPDATE]` | The check for a newer version |
 
 Normal, not errors:
@@ -75,7 +77,7 @@ Normal, not errors:
 - `[SHED] ... was locked: unlocked`
 
 Worth reporting:
-- `[LUCIA] stuck on her way` : the mod freed her. Useful to know how often, and if she then really moved on
+- `[LUCIA] stuck on her way` : the mod tried to free her. Useful to know how often, and if she then really moved on
 - `[JASON] did not get to`, `was caught at`, `he did not arrive`
 - `the game put the player back meanwhile: once more`, `asked again`, `still had him after the load, ... handed over` : repairs that are rarely needed. Useful to know that they were, and if Jason was there afterwards
 

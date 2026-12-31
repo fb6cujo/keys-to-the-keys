@@ -1,6 +1,6 @@
 # Keys to the Keys (beta)
 
-Jason's house in Key Lento, back as a home after the story: repaired, furnished and lived in, for Jason and Lucia.
+A single-player mod for Grand Theft Auto VI on PC: Jason's house in Key Lento, back as a home after the story. Repaired, furnished and lived in, for Jason and Lucia.
 
 > **BACK UP YOUR OWN SAVES BEFORE YOU INSTALL THIS MOD.** It changes your save permanently, and your backup is the only way back. [How to do it](#before-you-install)
 >
@@ -17,16 +17,17 @@ Jason's house in Key Lento, back as a home after the story: repaired, furnished 
 - Keys is your home instead of the penthouse. A save made there starts there
 - Your partner lives with you: they move around the house, go out in the daytime, come home in the evening and go to bed at night
 - Switching and hanging out work from home
+- At Keys, 12 home conversations about Giorgio's penthouse no longer come up; two rare ones still can. All other Chapter 5 lines stay
 
 **Outside**
-- Jason's car stands on the driveway and Lucia's under the house. After every load, both are back home
+- Jason's car stands on the driveway and Lucia's under the house. After a load, both are back home, except a car you're sitting in
 - One save spot for another car, under the house
 - The punching bag hangs under the house, next to the car spot. Walk up to it unarmed and punch; there is no prompt
 - Jason's boats and bikes are back at the house
 
 **House rules, as at the game's other homes**
 - No weapons in the house, unless you are wanted
-- You walk indoors and on the porches
+- You walk indoors, on the porches and in the shed below, no running or jumping
 
 **Also different**
 - The final mission's marker is hidden on the map. The mission itself stays in the Story list
@@ -47,6 +48,8 @@ The mod changes nothing in the game until you have finished the story.
 - Lucia can be missing her sleep prompt at the bed (seen once). Switching to Jason and back brings it back
 - Right after starting the game, the picture can look a little rough for about a second
 - Lucia looks grey in the character switcher
+- After a night together, Jason may only move between a few spots at home, without "Head out", until you load a save
+- In the evening, Jason can get stuck at the kitchen counter for a few seconds
 
 ## Planned
 - A settings menu: mod on and off, house repaired or not, bedroom wall colour, and help with preparing a save before you remove the mod
@@ -54,15 +57,15 @@ The mod changes nothing in the game until you have finished the story.
 - Lucia using her own side of the bed
 - A second save spot
 - Workouts at the house
-- Fewer lines about the penthouse at Keys, for example the ones with Giorgio. All other Chapter 5 lines stay
+- Two more penthouse conversations that can still come up at Keys
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.8 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.9 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - **LarpMoreBetter: independently tested by a player, not by us.** Version 0.9.5 of this mod ran on LarpMoreBetter 0.9.1 with ViceHook 0.34.0: "Head out", sleeping, loading a save made at Keys and switching at home worked. Two things did not: Lucia's daily plans, and switching to her from far away. Version 0.9.6 has a fix for the plans, but nobody has confirmed it there yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves first
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - Pick up Jason's $5,000 Rainy Day Fund in the burned house and save, if you have not yet. It is not tested whether you can still reach it with the mod on.
-- **Then back up your own saves.** Close the game and copy the whole save folder to a safe place. It is usually `%LOCALAPPDATA%\larp\data\<some code>\saves`.
+- **Then back up your own saves.** Close the game. Paste `%LOCALAPPDATA%\larp\data` into the address bar of the File Explorer and press Enter. Open the folder with the random code there, and copy the whole `saves` folder to a safe place.
 - **The mod changes your save permanently.** Keys becomes a property you own, and the game stores that the next time it saves, autosave included. Removing the mod does not undo it; only your backup does.
 
 ## Install
@@ -72,14 +75,14 @@ The mod changes nothing in the game until you have finished the story.
 
 **You were a playtester?** Delete `Keys2Keys-Playtest.asi` first. Never keep both.
 
-To check the download, compare this with the SHA-256 on the release page:
+To check the download, open PowerShell in the folder with the file and compare this with the SHA-256 on the release page:
 
 ```powershell
-Get-FileHash KeysToTheKeys.asi
+Get-FileHash .\KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 30 December 2026, 2 of 67 scanners on VirusTotal flagged version 0.9.8, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/19b9210ba0074c2f8e7e137c4350b69fb93ac1987ea826dbcab3f594dbf10e4e).
+Some antivirus programs flag this mod. On 30 December 2026, 2 of 66 scanners on VirusTotal flagged version 0.9.9, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/78293a4e9fa742220070f74f7a16653a6b02fc1e2dff2698d1e5629f88c26a76).
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
@@ -89,7 +92,7 @@ We checked the file and believe this is a false alarm. The scanners do not say e
 
 **Not sure? Then wait.** Please do not turn off your antivirus for this mod. If the file is suddenly gone from the `mods` folder, your antivirus has probably moved it to its quarantine.
 
-Only download it from this page, and [compare the SHA-256](#install) to be sure you have the same file. We will never ask you to run a command from a comment.
+Only download it from [Releases](https://github.com/fb6cujo/keys-to-the-keys/releases) here, and [compare the SHA-256](#install) to be sure you have the same file. We will never ask you to run a command from a comment.
 
 ## Updates
 When the game starts, the mod asks GitHub once if there is a newer version, and tells you in the game if there is (bottom left, after your first few steps). It downloads and installs nothing by itself, and sends nothing about you or your save. As with any website, GitHub sees your internet address.
