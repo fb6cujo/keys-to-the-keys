@@ -19,6 +19,13 @@ A single-player mod for Grand Theft Auto VI on PC: Jason's house in Key Lento, b
 - Switching and hanging out work from home
 - At Keys, 12 home conversations about Giorgio's penthouse no longer come up; two rare ones still can. All other Chapter 5 lines stay
 
+**A small menu**
+- Press **HOME**, or hold **LB + RB** for a second on a controller
+- It also opens before the story is finished, but nothing can be changed until the final mission is done in that save
+- Switch the mod on or off, and choose the bedroom's wall colour: as painted in your story, peach, green or blue
+- After switching the mod on or off, load your save once to finish. Your choice is kept, also after a restart
+- The switch is greyed out near Keys, during missions and while the game is busy. The menu tells you why
+
 **Outside**
 - Jason's car stands on the driveway and Lucia's under the house. After a load, both are back home, except a car you're sitting in
 - One save spot for another car, under the house
@@ -31,17 +38,18 @@ A single-player mod for Grand Theft Auto VI on PC: Jason's house in Key Lento, b
 
 **Also different**
 - The final mission's marker is hidden on the map. The mission itself stays in the Story list
+- While you replay the final mission, the mod switches itself off and the house is a ruin again, as the story expects. It comes back when the mission is over or you load a save
+- When both of them are at Keys, your partner has a dot on the map, as at the game's other homes
 
 The mod changes nothing in the game until you have finished the story.
 
 ## Not in yet
-- A settings menu. Everything is on or off together
 - Only one save spot for an extra car
 - Hugs and kisses with your partner at Keys, as in the later homes
 - Lucia's own way into the shared bed; for now she climbs over Jason
 
 ## Known bugs
-- **The final mission stops after Mendez while the mod is installed** ([#11](https://github.com/fb6cujo/keys-to-the-keys/issues/11), reported by a player). Before you play it again, close the game and take `KeysToTheKeys.asi` out of the `mods` folder. Put it back when you are done
+- **The final mission stopped after Mendez with the mod installed** ([#11](https://github.com/fb6cujo/keys-to-the-keys/issues/11), reported by a player). Since 0.9.11 the mod switches itself off for that mission. We tested that at the start of the mission, but nobody has played it to the end with this version yet. To be safe, close the game and take `KeysToTheKeys.asi` out of the `mods` folder before you play it again, and put it back when you are done
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
 - Lucia can be missing her sleep prompt at the bed (seen once by a player, should be fixed in 0.9.10). If it still happens: switching to Jason and back brings it back, and please send the log
@@ -50,7 +58,7 @@ The mod changes nothing in the game until you have finished the story.
 - After a night together, it can take part of the morning until Jason has his normal day and "Head out" back
 
 ## Planned
-- A settings menu: mod on and off, house repaired or not, bedroom wall colour, and help with preparing a save before you remove the mod
+- More in the menu: changing how the home looks, and help with preparing a save before you remove the mod
 - Hugs, kisses and other close moments at home
 - Lucia using her own side of the bed
 - A second save spot
@@ -59,7 +67,7 @@ The mod changes nothing in the game until you have finished the story.
 
 ## Before you install
 - **Finish the story first.**
-- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.10 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- You need the PC version in single player, with VODKA 0.7.7 or newer. Version 0.9.11 of this mod was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - **LarpMoreBetter: independently tested by a player, not by us.** Version 0.9.5 of this mod ran on LarpMoreBetter 0.9.1 with ViceHook 0.34.0: "Head out", sleeping, loading a save made at Keys and switching at home worked. Two things did not: Lucia's daily plans, and switching to her from far away. Version 0.9.6 has a fix for the plans, but nobody has confirmed it there yet ([issue 14](https://github.com/fb6cujo/keys-to-the-keys/issues/14)). Back up your saves first
 - You also need a mod loader: **ViceHook 0.31.0 or VISE 1.2.0. Never put both in the same folder**, or the game crashes at the start. VISE works since version 0.9.2 of this mod.
 - Pick up Jason's $5,000 Rainy Day Fund in the burned house and save, if you have not yet. It is not tested whether you can still reach it with the mod on.
@@ -80,12 +88,12 @@ Get-FileHash .\KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 31 December 2026, 2 of 70 scanners on VirusTotal flagged version 0.9.10, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/00b500f74fb0ee50f862a4d9960f000440e22fb24493f480536520ba4acd6c5e).
+Some antivirus programs flag this mod. On 1 January 2027, 3 of 64 scanners on VirusTotal flagged version 0.9.11: [see the full result](https://www.virustotal.com/gui/file/dc9dad9cb53fc18b60f9884b76e68b269d4844536be59a0723e4694002daaf71). Six more, Avast and AVG among them, had not answered by then.
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
 - It changes the running game's memory. That is how the mod works
-- It checks a few keys while you play, for walking and for the character switcher. It does not record what you type
+- It checks a few keys while you play, for walking, for the character switcher and for its menu. It does not record what you type
 - It goes online once per start, to ask GitHub if there is a newer version. It downloads and installs nothing, and [you can turn this off](#updates)
 
 **Not sure? Then wait.** Please do not turn off your antivirus for this mod. If the file is suddenly gone from the `mods` folder, your antivirus has probably moved it to its quarantine.
@@ -108,7 +116,7 @@ To turn this off, put an empty file named `KeysToTheKeys-noupdate.txt` in the `m
 1. With the mod still on, **empty the stash**. You cannot reach it without the mod. You can only carry $20,000, so bank the cash you have on you first. Then take the money out in parts and bank it in between.
 2. Drive any extra car out of the spot under the house. If you leave it there, it stays in your save, but it does not stand at the house without the mod.
 3. Save in a new slot and close the game.
-4. Delete `KeysToTheKeys.asi`.
+4. Delete `KeysToTheKeys.asi`, and `KeysToTheKeys.switch` if it is there (your choices from the menu).
 
 Your save still loads. The house is a ruin again, the penthouse is home again, and Keys stays on the map as a property you own.
 

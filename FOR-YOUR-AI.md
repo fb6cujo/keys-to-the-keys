@@ -29,7 +29,7 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Close the game before adding or removing the plugin.
 - Do not edit, delete or "repair" save files. Do not patch or decompile the plugin.
 - Do not install it together with `Keys2Keys-Playtest.asi`, the earlier test version of the same mod.
-- Works with VODKA 0.7.7 or newer. Mod version 0.9.10 was tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
+- Works with VODKA 0.7.7 or newer. Mod versions 0.9.10 and 0.9.11 were tested on VODKA 0.9.2, earlier versions on VODKA 0.9.1.
 - LarpMoreBetter is not tested by us. A player tested 0.9.5 on LarpMoreBetter 0.9.1 with ViceHook 0.34.0 independently (issue 14): "Head out", sleeping, loading at Keys and switching at home worked; Lucia's daily plans were not found and a switch to her from far away ended in the penthouse. 0.9.6 has a fix for the plans, not confirmed there yet. Tell the user exactly that, not that LarpMoreBetter is supported.
 - From mod version 0.9.9 on, 12 home conversations about the penthouse or Giorgio no longer come up at Keys. Two others (the cameras and nice cars, and the new apartment) can still come up; that is known. All other Chapter 5 lines stay on purpose, because the story is finished: do not suggest a bug report for them.
 - Needs one loader: ViceHook 0.31.0 or VISE 1.2.0 (VISE only from mod version 0.9.2 on). Never both in the same folder: the game then crashes at the start.
@@ -37,6 +37,8 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Do not advise downloading other versions from unknown sites.
 - Money must come out of the stash before the mod is removed, and the game has to be saved after that. A character carries $20,000 at most and loses anything above it. So the cash they carry goes to the bank first, then the stash comes out in parts, with a trip to the bank in between. An extra car on the save spot under the house is driven out first too. The full steps are in the readme under removing the mod.
 - Undoing the ownership of Keys: only the save copy made before installing is known to work. The save editor Save Garage may allow it one day; version 1.64.0 refuses to remove story safehouses such as this one. Check what the player's version says, and only ever try it on a copy of the save.
+- "The mod does nothing", from 0.9.11 on: first look for `[STORY] switched off in the menu` in the log. The menu opens with HOME, or LB + RB held for a second; a load finishes the change. "Not active yet" in the menu means that the final mission was never finished in that save. Rows marked "Coming soon" do nothing yet.
+- Final mission (issue 11): it stopped after Mendez with the mod in. From 0.9.11 on the mod switches itself off when "Meet with Abe" starts. That start is tested, the mission to its end is not. The safe way is to take the file out before it.
 - If you are not sure, say so. A guess written as a fact makes a bug harder to find.
 
 ## The files
@@ -48,6 +50,7 @@ Once per start of the game the mod asks GitHub for the list of released versions
 |---|---|
 | `KeysToTheKeys.log` | Current log. At about 256 KB it becomes the `-old` file |
 | `KeysToTheKeys-old.log` | The part before that |
+| `KeysToTheKeys.switch` | The choices made in the menu, two characters (from 0.9.11 on). `W0`, `W2`, `W4`, `W6` or `0` = the player switched the mod off. Deleting it means: on, wall colour as painted |
 | `KeysToTheKeys-report.txt` | Crash report, written at the **next start** after a crash with the mod loaded |
 
 ViceHook records the crash itself in `ViceHook-crash.txt`; the report copies it and adds the end of the log. A freeze that never closes by itself may leave no report.
@@ -67,7 +70,8 @@ Each line starts with the PC's local time. A line starting with `=====` marks a 
 | `[COVER]` | The bed covers, second set (from 0.9.10 on) |
 | `[STASH]`, `[CARS]`, `[VEHICLES]` | Money, cars, Jason's other vehicles |
 | `[SHED]` | The door under the house |
-| `[FINALE]` | The hidden mission marker |
+| `[FINALE]` | The hidden mission marker; from 0.9.11 on also the mod switching itself off for the final mission |
+| `[MENU]` | The mod's page opens or closes (from 0.9.11 on) |
 | `[MISSION]` | A mission starts or ends (from 0.9.9 on) |
 | `[CONV]` | The penthouse conversations that are left out (from 0.9.9 on) |
 | `[UPDATE]` | The check for a newer version |
