@@ -38,7 +38,7 @@ After the story, Jason's house in Key Lento is a burned ruin. The mod restores i
 - Money must come out of the stash before the mod is removed, and the game has to be saved after that. A character carries $20,000 at most and loses anything above it. So the cash they carry goes to the bank first, then the stash comes out in parts, with a trip to the bank in between. An extra car on the save spot under the house is driven out first too. The full steps are in the readme under removing the mod.
 - Undoing the ownership of Keys: only the save copy made before installing is known to work. The save editor Save Garage may allow it one day; version 1.64.0 refuses to remove story safehouses such as this one. Check what the player's version says, and only ever try it on a copy of the save.
 - "The mod does nothing", from 0.9.11 on: first look for `[STORY] switched off in the menu` in the log. The menu opens with HOME, or LB + RB held for a second; a load finishes the change. "Not active yet" in the menu means that the final mission was never finished in that save. Rows marked "Coming soon" do nothing yet.
-- Final mission (issue 11): it stopped after Mendez with the mod in. From 0.9.11 on the mod switches itself off when "Meet with Abe" starts. That start is tested, the mission to its end is not. The safe way is to take the file out before it.
+- Final mission (issue 11): it stopped after Mendez with the mod in. From 0.9.11 on the mod switches itself off when "Meet with Abe" starts. We tested that start, and a player has played it to the end with 0.9.11. If it stops again: the log, please, and take the file out for that mission.
 - If you are not sure, say so. A guess written as a fact makes a bug harder to find.
 
 ## The files

@@ -38,7 +38,7 @@ A single-player mod for Grand Theft Auto VI on PC: Jason's house in Key Lento, b
 
 **Also different**
 - The final mission's marker is hidden on the map. The mission itself stays in the Story list
-- While you replay the final mission, the mod switches itself off and the house is a ruin again, as the story expects. It comes back when the mission is over or you load a save
+- While you replay the final mission, the mod switches itself off and the house is a ruin again, as the story expects. It comes back when the mission is over or you load a save. A player has played it to the end this way with 0.9.11 ([#11](https://github.com/fb6cujo/keys-to-the-keys/issues/11))
 - When both of them are at Keys, your partner has a dot on the map, as at the game's other homes
 
 The mod changes nothing in the game until you have finished the story.
@@ -49,7 +49,6 @@ The mod changes nothing in the game until you have finished the story.
 - Lucia's own way into the shared bed; for now she climbs over Jason
 
 ## Known bugs
-- **The final mission stopped after Mendez with the mod installed** ([#11](https://github.com/fb6cujo/keys-to-the-keys/issues/11), reported by a player). Since 0.9.11 the mod switches itself off for that mission. We tested that at the start of the mission, but nobody has played it to the end with this version yet. To be safe, close the game and take `KeysToTheKeys.asi` out of the `mods` folder before you play it again, and put it back when you are done
 - Lucia cannot use her phone while she is in bed with Jason
 - Only part of Lucia's bedwear may show
 - Lucia can be missing her sleep prompt at the bed (seen once by a player, should be fixed in 0.9.10). If it still happens: switching to Jason and back brings it back, and please send the log
