@@ -87,7 +87,7 @@ Get-FileHash .\KeysToTheKeys.asi
 ```
 
 ## Antivirus warnings
-Some antivirus programs flag this mod. On 1 January 2027, 3 of 64 scanners on VirusTotal flagged version 0.9.11: [see the full result](https://www.virustotal.com/gui/file/dc9dad9cb53fc18b60f9884b76e68b269d4844536be59a0723e4694002daaf71). Six more, Avast and AVG among them, had not answered by then.
+Some antivirus programs flag this mod. On 1 January 2027, 4 of 51 scanners on VirusTotal flagged version 0.9.11, Microsoft's among them: [see the full result](https://www.virustotal.com/gui/file/dc9dad9cb53fc18b60f9884b76e68b269d4844536be59a0723e4694002daaf71). Another 19, Avast and AVG among them, gave no answer.
 
 We checked the file and believe this is a false alarm. The scanners do not say exactly why they flag it, but these things can look suspicious:
 - It is new and has no digital signature
